@@ -86,7 +86,7 @@ ul.task-list{list-style: none;}
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-press .list');
+    const listingTargetEl = window.document.querySelector('#listing-forthcoming .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -99,7 +99,7 @@ ul.task-list{list-style: none;}
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-press'] = new List('listing-press', options);
+    window['quarto-listings']['listing-forthcoming'] = new List('listing-forthcoming', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -194,8 +194,43 @@ ul.task-list{list-style: none;}
 
 <section id="in-preparation" class="level2">
 <h2 class="anchored" data-anchor-id="in-preparation">In preparation</h2>
-<div id="forthcoming">
-
+<div id="listing-forthcoming" class="quarto-listing quarto-listing-container-custom">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css">
+<style>
+  .btn-xs {
+    padding: 1px 5px;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .ai-lg {
+    font-size: 1.2em;  /* Adjust as needed */
+  }
+</style>
+<ul class="list">
+    <li data-index="0">
+      Varying sources of uncertainty in risk-relevant hazard projections across the United States 
+      <br>
+      <p>
+      <!-- paper info for not-yet-published papers -->
+        <small class="text-muted">
+          2025. D.C. Lafferty, S.H. Hartke, R.L. Sriver, F. Lehner, A.J. Newman, E. Guttmann, P.A. Ullrich, V. Srikrishnan. <em>In Review</em>.
+        </small>
+      <!-- paper info for published papers -->
+      <br>
+        <a role="button" href="https://essopenarchive.org/doi/full/10.22541/essoar.15003332/v1" type="button" class="btn btn-outline-secondary btn-xs"> 
+          <i class="ai ai-open-access ai-lg"></i> Open Access
+        </a>
+        <a role="button" href="https://github.com/david0811/conus_comparison_lafferty-etal-2026" type="button" class="btn btn-outline-secondary btn-xs"> 
+          <i class="bi bi-github ai-lg"></i> GitHub 
+        </a>
+      </p>
+      <hr>
+    </li>
+</ul>
+<div class="listing-no-matching d-none">
+No matching items
+</div>
 </div>
 <!-- ## In press
 :::{#press}
@@ -427,44 +462,7 @@ No matching items
 
 </section>
 
-<div class="quarto-listing quarto-listing-container-custom" id="listing-press">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css">
-<style>
-  .btn-xs {
-    padding: 1px 5px;
-    font-size: 15px;
-    margin-top: 10px;
-    margin-bottom: 10px;
-  }
-  .ai-lg {
-    font-size: 1.2em;  /* Adjust as needed */
-  }
-</style>
-<ul class="list">
-    <li data-index="0">
-      Varying sources of uncertainty in risk-relevant hazard projections across the United States 
-      <br>
-      <p>
-      <!-- paper info for not-yet-published papers -->
-        <small class="text-muted">
-          2025. D.C. Lafferty, S.H. Hartke, R.L. Sriver, F. Lehner, A.J. Newman, E. Guttmann, P.A. Ullrich, V. Srikrishnan. <em>In Review</em>.
-        </small>
-      <!-- paper info for published papers -->
-      <br>
-        <a role="button" href="https://essopenarchive.org/doi/full/10.22541/essoar.15003332/v1" type="button" class="btn btn-outline-secondary btn-xs"> 
-          <i class="ai ai-open-access ai-lg"></i> Open Access
-        </a>
-        <a role="button" href="https://github.com/david0811/conus_comparison_lafferty-etal-2026" type="button" class="btn btn-outline-secondary btn-xs"> 
-          <i class="bi bi-github ai-lg"></i> GitHub 
-        </a>
-      </p>
-      <hr>
-    </li>
-</ul>
-<div class="listing-no-matching d-none">
-No matching items
-</div>
-</div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
