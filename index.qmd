@@ -25,7 +25,7 @@ about:
 
 ::: {#hero-heading}
 
-I am a research scientist at [Verisk](https://www.verisk.com/) Extreme Event Solutions in the Climate Statistics Team.
+I am a research scientist at [Verisk](https://www.verisk.com/) Catastrophe and Risk Solutions in the Climate Statistics Team.
 
 Previously, I worked as a postdoctoral researcher in the [Department of Biological and Environmental Engineering](https://cals.cornell.edu/biological-environmental-engineering) at Cornell University, with [Professor Vivek Srikrishnan](https://viveks.me/).
 

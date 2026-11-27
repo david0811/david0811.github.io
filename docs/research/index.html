@@ -93,9 +93,9 @@ ul.task-list{list-style: none;}
     }
 
     const options = {
-      valueNames: ['listing-title','listing-type','listing-author','listing-year','listing-status',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-type','listing-author','listing-year','listing-status','listing-pubopen','listing-github',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-type","listing-author","listing-year","listing-status"],
+      searchColumns: ["listing-title","listing-type","listing-author","listing-year","listing-status","listing-pubopen","listing-github"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -214,10 +214,16 @@ ul.task-list{list-style: none;}
       <p>
       <!-- paper info for not-yet-published papers -->
         <small class="text-muted">
-          2025. D.C. Lafferty, S.H. Hartke, R.L. Sriver, F. Lehner, A.J. Newman, E. Guttmann, P.A. Ullrich, V. Srikrishnan. <em>In Preparation</em>.
+          2025. D.C. Lafferty, S.H. Hartke, R.L. Sriver, F. Lehner, A.J. Newman, E. Guttmann, P.A. Ullrich, V. Srikrishnan. <em>In Review</em>.
         </small>
       <!-- paper info for published papers -->
       <br>
+        <a role="button" href="https://essopenarchive.org/doi/full/10.22541/essoar.15003332/v1" type="button" class="btn btn-outline-secondary btn-xs"> 
+          <i class="ai ai-open-access ai-lg"></i> Open Access
+        </a>
+        <a role="button" href="https://github.com/david0811/conus_comparison_lafferty-etal-2026" type="button" class="btn btn-outline-secondary btn-xs"> 
+          <i class="bi bi-github ai-lg"></i> GitHub 
+        </a>
       </p>
       <hr>
     </li>
